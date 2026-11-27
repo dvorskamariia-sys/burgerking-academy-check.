@@ -42,8 +42,8 @@ a{color:#a93216}
 </main>
 <footer>Burger Academy • Interní vzdělávací portál. Obsah školení musí schválit odpovědná osoba.</footer>
 <script>
-const SUPABASE_URL = "VLOZ_PROJECT_URL";
-const SUPABASE_PUBLISHABLE_KEY = "VLOZ_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://ehoyatfmanygfjskumzc.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_sOkf8UMP3SLdyQWdtyQG8w_JwC5WLUO";
 const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("VLOZ_") && !SUPABASE_PUBLISHABLE_KEY.includes("VLOZ_");
 const sb = configured ? window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY) : null;
 const $=id=>document.getElementById(id);
