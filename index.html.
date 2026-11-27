@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burger Academy</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #171717;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #d62300;
+  padding: 30px 15px;
+}
+h1 { margin: 0; font-size: 30px; }
+main { padding: 20px; }
+.card {
+  background: #292929;
+  padding: 22px;
+  margin: 15px auto;
+  border-radius: 14px;
+  max-width: 450px;
+}
+button {
+  background: #d62300;
+  color: white;
+  border: 0;
+  padding: 15px;
+  border-radius: 9px;
+  width: 100%;
+  font-size: 17px;
+}
+p { color: #ddd; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>BURGER ACADEMY</h1>
+<p>Vzdělávání a rozvoj zaměstnanců</p>
+</header>
+
+<main>
+<h2>Vítej v Burger Academy!</h2>
+<p>Vyber si oblast školení.</p>
+
+<div class="card">
+<h2>🍔 Produktové školení</h2>
+<p>Produkty, receptury a standardy přípravy.</p>
+<button onclick="alert('Produktové školení připravujeme.')">
+Otevřít školení
+</button>
+</div>
+
+<div class="card">
+<h2>🧼 Bezpečnost potravin</h2>
+<p>Hygiena a bezpečnost při práci s potravinami.</p>
+<button onclick="alert('Školení připravujeme.')">
+Otevřít školení
+</button>
+</div>
+
+<div class="card">
+<h2>🦺 Bezpečnost práce</h2>
+<p>Bezpečnostní pravidla a pracovní standardy.</p>
+<button onclick="alert('Školení připravujeme.')">
+Otevřít školení
+</button>
+</div>
+
+<div class="card">
+<h2>📝 Závěrečné testy</h2>
+<p>Ověření získaných znalostí.</p>
+<button onclick="alert('Testy připravujeme.')">
+Otevřít testy
+</button>
+</div>
+
+</main>
+</body>
+</html>
